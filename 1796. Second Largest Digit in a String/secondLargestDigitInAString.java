@@ -1,7 +1,7 @@
 class Solution {
     public int secondHighest(String s) {
         int large = -1;
-        int slarge = -2;
+        int slarge = -3;
         for(int i = 0; i < s.length(); i++){
             int number;
             if((int)s.charAt(i) >= 48 && (int)s.charAt(i) <= 57){
